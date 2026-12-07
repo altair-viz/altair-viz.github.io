@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -8,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Dendrogram of Hierarchical Clustering &#8212; Vega-Altair 6.3.0.post4+gb2ca919d documentation</title>
+    <title>Dendrogram of Hierarchical Clustering &#8212; Vega-Altair 6.4.0 documentation</title>
   
   
   
@@ -27,26 +26,27 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/altair-plot.css?v=a673d9d3" />
-    <link rel="stylesheet" type="text/css" href="../_static/altair-gallery.css?v=cf4dead5" />
+    <link rel="stylesheet" type="text/css" href="../_static/altair-gallery.css?v=85aa3190" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/theme_overrides.css?v=9524fec3" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=25f8e8d1" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=64cc4de3f052d77215f0"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0" />
 
-    <script src="../_static/documentation_options.js?v=400d24f5"></script>
+    <script src="../_static/documentation_options.js?v=0eb1ae0c"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/gallery-marimo.js?v=30441977"></script>
     <script defer="defer" type="module" src="https://pyscript.net/releases/2025.2.2/core.js"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
@@ -62,7 +62,7 @@
     <link rel="search" title="Search" href="../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="6.3.0.post4+gb2ca919d" />
+  <meta name="docsearch:version" content="6.4.0" />
   
     
     <script src="../_static/searchtools.js"></script>
@@ -110,7 +110,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -132,8 +132,8 @@
     
     
     
-    <img src="../_static/altair-logo-light.png" class="logo__image only-light" alt="Vega-Altair 6.3.0.post4+gb2ca919d documentation - Home"/>
-    <img src="../_static/altair-logo-light.png" class="logo__image only-dark pst-js-only" alt="Vega-Altair 6.3.0.post4+gb2ca919d documentation - Home"/>
+    <img src="../_static/altair-logo-light.png" class="logo__image only-light" alt="Vega-Altair 6.4.0 documentation - Home"/>
+    <img src="../_static/altair-logo-light.png" class="logo__image only-dark pst-js-only" alt="Vega-Altair 6.4.0 documentation - Home"/>
   
   
 </a></div>
@@ -215,7 +215,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -226,15 +226,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
     <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
     <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
     <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -271,7 +271,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -362,15 +362,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
     <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
     <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
     <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -453,6 +453,12 @@
 <span id="gallery-dendrogram"></span><h1>Dendrogram of Hierarchical Clustering<a class="headerlink" href="#dendrogram-of-hierarchical-clustering" title="Link to this heading">#</a></h1>
 <p>This is a dendrogram from the result of a hierarchical clustering. It’s based on the example from
 <a class="reference external" href="https://scikit-learn.org/stable/auto_examples/cluster/plot_agglomerative_dendrogram.html">https://scikit-learn.org/stable/auto_examples/cluster/plot_agglomerative_dendrogram.html</a></p>
+<button
+  type="button"
+  class="gallery-marimo-toggle"
+  title="Edit and run Python in your browser. Powered by marimo."
+  data-marimo-src="../_static/gallery-marimo.html?embed=true&amp;show-chrome=false#code/MQAg9BIM4MYE4EsAOAXAUKOBTAjgVwWygFokBPFACwHsA7EAXhACIA+BgZgDoBGH5jCAAmWJFlojaMBFiiMQAbWYBDADYplhZgBoWtPAFtyOlkmUTlUZgF0MghSmrVVXA8sQHqXIQihJVymS2oDBYqqoA+tR4KEgx8ioARtQAblgCoBBgaGgIRtRwKCBuHtQ5ykhI8iV5XgCClQAUAO4IQlQMzABmeOHMAJQ5aAACFUhcoeFoIl0gEY39AFxoIKsgeUgFRWYWcpYgSEIraxtbIGoahOd76serp4Ug+kZk109IOWsgoFRYICnuBDKRKqP4AA0kYOgNGa9ESYWozXWe3oWAAHlgjAE4K9orF4tRZmDYMgyBNVHgoCgsHAuJQZHB3DBKGTJEI4NQAOaMgxQu7fECNSgoWJQRYQITUGBQLgk8hcAqcsCSmBgOVkMDYLo08ShMCc8Q05TUoRq6TymAUqk0ukMpks7zidlcnl0lAGVTAdXkynU2n0o1wZmsp0c7nKAyDL6gZqUHUgX7CUMuiPrFBQMKzXwJuB4KTGrBCaB4ZkJyjGp7UYoFP5UcwgDggUFpVRyQllv5ssM8nNYP7uP5QGG0Lj8yTyADe-K+AHIhDAnHAhDPFooFAAGLjr3SbgAcPF3AHYOLvdwA2Q9n9dHgCcZ4ALDuuPujyfz5fr4e74+QJv19ZtGnRQ-10HheHXABWHgOBvCDrwgk9Dy-UDwKgmC4N3BCj2Q38twAoCN2fA9j1PC8r1vB9AK+NYwI4Q8eAAJjPG9dw4Bjrw4dd13vXcqOokBaPopiWLYjiuJ4vjqLAnhIOg2D4MQr98P4wjt1wm91xvFieC0piD3kw8nw0rT910s99LgwzcP-SS1lUlCGIQrSODPdiYN3e97wghiHKcm8XLcljPO8p8bIIzdjO0syLPXQygIErgb2I7zzxMhidIgx94rApKjxS5iWPS2Csv4hLHJg-zXPXdzgoY5TqIUQTGOY1j2NY8TePi7hdwY3dIKY9iGI0hj7w4Wy1m63r+qqob1xGsbssS5LeoKnqMvveqvnshKP2C9cdPvWDMpglDdq8-ab0OiDjpvULNrskCEo8iCPPvQ9js8m9Dx-MDnte97Rs+767vGxQwLOuCDqO0bbvi+9nzew94Nim90tYzrSvhjykORr80ZPUGnq8-6PsO777tWbaGKImC3w4HgH3ohCz10an91p096cZnhmZB8Kt1Z59mPvHhLxgryzyPSDBdSkWxcuiDJaRiC+ZUtm5Lphm3p5lzCbPLgKvvddJYyg8nL1g2tKNk3YLNk74rZ4XRbPcXFaliCKcULHEdx1GDwJ7Lqc46q736vGXth0rGINriYKvbzw93SP+P1w3jdMqDMJgz2FEmvrvJm4bRsJtiuE8j8Ctg1HPJL6ny6vSuIOrkr+Oj4O47D1GI+sCmZwQBcCmXVcFAUCCBZAMe1J58fp7CtXJ9ZheGyXjhJ5zmSZ8ezjx+3ueGq88eD7U67x5PvetrPJfL-H96b7X0HR8euCb8epG8If9jx8-tSr3H3-z7sphceQC1KwXHmAgBlMZJL2gTPWeoFZ45w0uAx6fBUEb0gWDRyM9sFT1XjPfBmDGpH1AiQgSZ9QJn3XrvUCNDyGoOfkQmSqCuIzyNmwv8Od2FqW4aBb+fDOG9wQCkVQK5FDxVWDORoh5+gzl0FI3csj5EizkSAKREElFqMaDJTRUiZGqKkfeXRjRFEGMaDeYxPNjEaLMfo+RjQjFmIYgxSxNj7EMQ4LIiRIB7oAF9PhrBmCAA0KAIigmUF0MJUpGiSCWBI5gCSJEAHEsBFETKoKUxoEB0BAO2dJWBlBpCgPExJpU5hdA5AYeQCBaAoEaLQcY7hGRkBieIJQ-dFxCBsP0VwNSFhRlKhERw1Tan1MaXAZprTaDtIHkubprhlBogWCAAA1AJAZ-FsAoDwHAegjJaAGkaBECp1ADC6CGdQUC65BhjiwLMEJEQhCRNmUIKZcSykJIEGUlJRQXk1ILMIY0ESeRYFHB80ppVQAIFmGQaI-wZBIkTF2FMVT9jKBAAucIWAYAoGyfQdseAkBQDaFgYgkpYQsAAKrMGhBUWQuhfi0AkTGP4MB6zYE5O4IsiZ7wYoKLQGkbZZiJkJcSkQZLET0GYNSt4mwanpgEqzXQjZzBFnhhIzFUAIhogANbyCULq-guhmC6oYiYE1OqODmt1feGwGrnBarIHqpgSgnVGpYE6s1xqnVWu9Tq21tgJFPIiC8+QhxXA0kOd4tY4aAAiQKABiIKpkzM6TYXQmLDC0CgAwTV2qdX9EJtRONibk2SCUPONNAE+UUgMNm3NDqIhOsLdG1YoIuihJqSINEDAAAquYsBFq+IgTkwoIhdvRH2gdEiNnUS2Ts+gwaXkBNWFAaIQY-hMAeUuzpbz+SJEsJu846guAAGFyyFEaGunZoQbnRg7CASltKxDIj5fkDMRZ2zoqHNEVQIg4AHCtAmZoVZ3AGGKV8H9vR-3yAPRmBZcAdURFzKCBYXBdTUBEI0CRFwuAAA1GgWoYosAAiiYXFKBQSdAGEW3DeGGKEd1RwUjNGcMnoAJqEc9SxhlCBKNYGo7O2dYGeCwcPQhpDKGsBoYw1htjKB8OMZ1TwFjhaQDya4Jx5gbrVO6A0+xhj2mdXEbI0J-kYGGJifgyUSTvRpM9Nk9JjTBGLXMdM3pspuGtM+t0+pzzHHDNOvvKp-kd61jMncKE8cTAoN-ppKs84cADCibWRZldwhInUjREUJgJaNBJojNJnwOLGgBHhK2Bg5bmDCNUOmkAPaHnhMiRkmAbz+hhdWBFwoQz0Q5ePQp89kXsNlODVl9AXwek2Z69l4bpUhBkAYGpcwnIqNLdUAgTktBOihFqTSL5awHNSEw05spaJ5B0cYzx84aJfAMAnMwbkbRmCLATWoDMxqKOgme8wAAcoYeEAH2xytqXIGplYRBWF8S2spY3zsnt7b1wjZWwhih+wMUL6XGhdai+IEAAAyDFF7QljZ6UQZwaQIiwDUCd0qPbmBDgHF00LEw6BdA2zsmn-EzBCB8Acu7zBHBIGezJbQzB20oGF+ufxE2We0DZ5yDnIa6BsrqRIvwyhpB8-XMzhccv2fYAiIs3ws3+LI4q691sg6JG4pgDqnNFv3sSMe0IBgDusDM6QByMQhQZBQBN9RT7AnmAAAk7RBnpGy1QIBT1Wj9DUzkIBY3JnDAYfbqxZ3zt2UMaFcwIi0EKxECIjAmDMEL24GphfnvmcqFwXMtAFhoCAA"
+>Try this example</button><div class="gallery-static-example docutils container">
 
 <div id="dendrogram-rst-altair-plot-0">
 <script>
@@ -753,7 +759,8 @@ Attribute syntax</label><div class="sd-tab-content docutils">
 </div>
 </div>
 </div>
-</section>
+</div>
+<div class="gallery-marimo-example" hidden></div></section>
 <div class="gallery-backlinks docutils container">
 <p></p><p></p><p>Learn more in these related doc sections:</p>
 <ul class="simple">
@@ -792,8 +799,8 @@ Attribute syntax</label><div class="sd-tab-content docutils">
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -814,7 +821,6 @@ Attribute syntax</label><div class="sd-tab-content docutils">
 
   <p class="sphinx-version">
     Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
-    <br/>
   </p>
 </div>
       
@@ -827,7 +833,7 @@ Attribute syntax</label><div class="sd-tab-content docutils">
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.22.0.
 </p></div>
       
     </div>

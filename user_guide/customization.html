@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -8,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Customizing Visualizations &#8212; Vega-Altair 6.3.0.post4+gb2ca919d documentation</title>
+    <title>Customizing Visualizations &#8212; Vega-Altair 6.4.0 documentation</title>
   
   
   
@@ -27,26 +26,27 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=cb8930eaaf36d9849b67" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=64cc4de3f052d77215f0" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/altair-plot.css?v=a673d9d3" />
-    <link rel="stylesheet" type="text/css" href="../_static/altair-gallery.css?v=cf4dead5" />
+    <link rel="stylesheet" type="text/css" href="../_static/altair-gallery.css?v=85aa3190" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/theme_overrides.css?v=9524fec3" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=25f8e8d1" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=cb8930eaaf36d9849b67"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=64cc4de3f052d77215f0"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0" />
 
-    <script src="../_static/documentation_options.js?v=400d24f5"></script>
+    <script src="../_static/documentation_options.js?v=0eb1ae0c"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/gallery-marimo.js?v=30441977"></script>
     <script defer="defer" type="module" src="https://pyscript.net/releases/2025.2.2/core.js"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
@@ -64,7 +64,7 @@
     <link rel="prev" title="Times &amp; Dates" href="times_and_dates.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="6.3.0.post4+gb2ca919d" />
+  <meta name="docsearch:version" content="6.4.0" />
   
     
     <script src="../_static/searchtools.js"></script>
@@ -112,7 +112,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -134,8 +134,8 @@
     
     
     
-    <img src="../_static/altair-logo-light.png" class="logo__image only-light" alt="Vega-Altair 6.3.0.post4+gb2ca919d documentation - Home"/>
-    <img src="../_static/altair-logo-light.png" class="logo__image only-dark pst-js-only" alt="Vega-Altair 6.3.0.post4+gb2ca919d documentation - Home"/>
+    <img src="../_static/altair-logo-light.png" class="logo__image only-light" alt="Vega-Altair 6.4.0 documentation - Home"/>
+    <img src="../_static/altair-logo-light.png" class="logo__image only-dark pst-js-only" alt="Vega-Altair 6.4.0 documentation - Home"/>
   
   
 </a></div>
@@ -217,7 +217,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -228,15 +228,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
     <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
     <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
     <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -273,7 +273,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -282,7 +282,7 @@
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -366,15 +366,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
     <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
     <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
     <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -489,7 +489,7 @@
 <li class="toctree-l1"><a class="reference internal" href="compound_charts.html">Layered &amp; Multi-View Charts</a></li>
 <li class="toctree-l1"><a class="reference internal" href="scale_resolve.html">Scale &amp; Guide Resolution</a></li>
 <li class="toctree-l1"><a class="reference internal" href="times_and_dates.html">Times &amp; Dates</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">Customizing Visualizations</a></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Customizing Visualizations</a></li>
 <li class="toctree-l1"><a class="reference internal" href="configuration.html">Top-Level Chart Configuration</a></li>
 <li class="toctree-l1"><a class="reference internal" href="saving_charts.html">Saving Altair Charts</a></li>
 </ul>
@@ -581,7 +581,7 @@ For example, suppose we are creating a scatter plot of the <code class="docutils
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Acceleration", "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Acceleration", "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -620,7 +620,7 @@ chart. Here we will use the <code class="xref py py-meth docutils literal notran
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}, "mark": {"color": "red", "opacity": 0.2}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Acceleration", "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}, "mark": {"color": "red", "opacity": 0.2}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Acceleration", "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -656,7 +656,7 @@ argument to the <code class="docutils literal notranslate"><span class="pre">mar
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point", "color": "red", "opacity": 0.2}, "encoding": {"x": {"field": "Acceleration", "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point", "color": "red", "opacity": 0.2}, "encoding": {"x": {"field": "Acceleration", "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -688,7 +688,7 @@ you can map a property directly to a value using the <a class="reference interna
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"color": {"value": "red"}, "opacity": {"value": 0.2}, "x": {"field": "Acceleration", "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"color": {"value": "red"}, "opacity": {"value": 0.2}, "x": {"field": "Acceleration", "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -736,7 +736,7 @@ just before the chart is rendered.</p>
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/iowa-electricity.csv"}, "mark": {"type": "area"}, "encoding": {"color": {"field": "source", "type": "nominal"}, "x": {"field": "year", "type": "temporal"}, "y": {"field": "net_generation", "stack": "normalize", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/iowa-electricity.csv"}, "mark": {"type": "area"}, "encoding": {"color": {"field": "source", "type": "nominal"}, "x": {"field": "year", "type": "temporal"}, "y": {"field": "net_generation", "stack": "normalize", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -759,7 +759,7 @@ just before the chart is rendered.</p>
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/iowa-electricity.csv"}, "mark": {"type": "area"}, "encoding": {"color": {"field": "source", "type": "nominal"}, "x": {"field": "year", "type": "temporal"}, "y": {"field": "net_generation", "stack": "normalize", "type": "quantitative"}}, "title": "Iowa's green energy boom", "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/iowa-electricity.csv"}, "mark": {"type": "area"}, "encoding": {"color": {"field": "source", "type": "nominal"}, "x": {"field": "year", "type": "temporal"}, "y": {"field": "net_generation", "stack": "normalize", "type": "quantitative"}}, "title": "Iowa's green energy boom", "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -788,7 +788,7 @@ just before the chart is rendered.</p>
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/iowa-electricity.csv"}, "mark": {"type": "area"}, "encoding": {"color": {"field": "source", "type": "nominal"}, "x": {"field": "year", "type": "temporal"}, "y": {"field": "net_generation", "stack": "normalize", "type": "quantitative"}}, "title": {"text": "Iowa's green energy boom", "subtitle": "A growing share of the state's energy has come from renewable sources"}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/iowa-electricity.csv"}, "mark": {"type": "area"}, "encoding": {"color": {"field": "source", "type": "nominal"}, "x": {"field": "year", "type": "temporal"}, "y": {"field": "net_generation", "stack": "normalize", "type": "quantitative"}}, "title": {"text": "Iowa's green energy boom", "subtitle": "A growing share of the state's energy has come from renewable sources"}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -817,7 +817,7 @@ just before the chart is rendered.</p>
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/iowa-electricity.csv"}, "mark": {"type": "area"}, "encoding": {"color": {"field": "source", "type": "nominal"}, "x": {"field": "year", "type": "temporal"}, "y": {"field": "net_generation", "stack": "normalize", "type": "quantitative"}}, "title": {"text": "Iowa's green energy boom", "subtitle": ["A growing share of the state's energy", "has come from renewable sources"]}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/iowa-electricity.csv"}, "mark": {"type": "area"}, "encoding": {"color": {"field": "source", "type": "nominal"}, "x": {"field": "year", "type": "temporal"}, "y": {"field": "net_generation", "stack": "normalize", "type": "quantitative"}}, "title": {"text": "Iowa's green energy boom", "subtitle": ["A growing share of the state's energy", "has come from renewable sources"]}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -851,7 +851,7 @@ and to <code class="docutils literal notranslate"><span class="pre">orient</span
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/iowa-electricity.csv"}, "mark": {"type": "area"}, "encoding": {"color": {"field": "source", "type": "nominal"}, "x": {"field": "year", "type": "temporal"}, "y": {"field": "net_generation", "stack": "normalize", "type": "quantitative"}}, "title": {"text": "Iowa's green energy boom", "anchor": "start", "offset": 20, "orient": "bottom", "subtitle": "A growing share of the state's energy has come from renewable sources"}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/iowa-electricity.csv"}, "mark": {"type": "area"}, "encoding": {"color": {"field": "source", "type": "nominal"}, "x": {"field": "year", "type": "temporal"}, "y": {"field": "net_generation", "stack": "normalize", "type": "quantitative"}}, "title": {"text": "Iowa's green energy boom", "anchor": "start", "offset": 20, "orient": "bottom", "subtitle": "A growing share of the state's energy has come from renewable sources"}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -889,7 +889,7 @@ to be relative to the <code class="docutils literal notranslate"><span class="pr
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/iowa-electricity.csv"}, "mark": {"type": "area"}, "encoding": {"color": {"field": "source", "type": "nominal"}, "x": {"field": "year", "type": "temporal"}, "y": {"field": "net_generation", "stack": "normalize", "type": "quantitative"}}, "title": {"text": "Iowa's green energy boom", "anchor": "start", "frame": "group", "offset": 20, "orient": "bottom", "subtitle": ["A growing share of the state's energy has come from", "renewable sources"]}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/iowa-electricity.csv"}, "mark": {"type": "area"}, "encoding": {"color": {"field": "source", "type": "nominal"}, "x": {"field": "year", "type": "temporal"}, "y": {"field": "net_generation", "stack": "normalize", "type": "quantitative"}}, "title": {"text": "Iowa's green energy boom", "anchor": "start", "frame": "group", "offset": 20, "orient": "bottom", "subtitle": ["A growing share of the state's energy has come from", "renewable sources"]}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -922,7 +922,7 @@ following plot:</p>
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Acceleration", "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Acceleration", "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -946,7 +946,7 @@ in quantitative axes; if you would like to turn this off, you can add the
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Acceleration", "scale": {"zero": false}, "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Acceleration", "scale": {"zero": false}, "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -968,7 +968,7 @@ in quantitative axes; if you would like to turn this off, you can add the
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Acceleration", "scale": {"domain": [5, 20]}, "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Acceleration", "scale": {"domain": [5, 20]}, "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -992,7 +992,7 @@ the <code class="docutils literal notranslate"><span class="pre">&quot;clip&quot
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point", "clip": true}, "encoding": {"x": {"field": "Acceleration", "scale": {"domain": [5, 20]}, "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point", "clip": true}, "encoding": {"x": {"field": "Acceleration", "scale": {"domain": [5, 20]}, "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -1015,7 +1015,7 @@ limit to the edge of the domain:</p>
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Acceleration", "scale": {"domain": [5, 20], "clamp": true}, "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "params": [{"name": "param_1e9efca18e7a2868", "select": {"type": "interval", "encodings": ["x", "y"]}, "bind": "scales"}], "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Acceleration", "scale": {"domain": [5, 20], "clamp": true}, "type": "quantitative"}, "y": {"field": "Horsepower", "type": "quantitative"}}, "params": [{"name": "param_1e9efca18e7a2868", "select": {"type": "interval", "encodings": ["x", "y"]}, "bind": "scales"}], "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -1753,7 +1753,7 @@ added to its specification:</p>
 <span class="n">chart</span><span class="o">.</span><span class="n">to_dict</span><span class="p">()</span>
 </pre></div>
 </div>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>    {&#39;config&#39;: {&#39;view&#39;: {&#39;continuousWidth&#39;: 300, &#39;continuousHeight&#39;: 300}}, &#39;data&#39;: {&#39;url&#39;: &#39;https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json&#39;}, &#39;mark&#39;: {&#39;type&#39;: &#39;point&#39;}, &#39;encoding&#39;: {&#39;x&#39;: {&#39;field&#39;: &#39;Horsepower&#39;, &#39;type&#39;: &#39;quantitative&#39;}, &#39;y&#39;: {&#39;field&#39;: &#39;Miles_per_Gallon&#39;, &#39;type&#39;: &#39;quantitative&#39;}}, &#39;$schema&#39;: &#39;https://vega.github.io/schema/vega-lite/v6.4.1.json&#39;}
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>    {&#39;config&#39;: {&#39;view&#39;: {&#39;continuousWidth&#39;: 300, &#39;continuousHeight&#39;: 300}}, &#39;data&#39;: {&#39;url&#39;: &#39;https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json&#39;}, &#39;mark&#39;: {&#39;type&#39;: &#39;point&#39;}, &#39;encoding&#39;: {&#39;x&#39;: {&#39;field&#39;: &#39;Horsepower&#39;, &#39;type&#39;: &#39;quantitative&#39;}, &#39;y&#39;: {&#39;field&#39;: &#39;Miles_per_Gallon&#39;, &#39;type&#39;: &#39;quantitative&#39;}}, &#39;$schema&#39;: &#39;https://vega.github.io/schema/vega-lite/v6.4.1.json&#39;}
 </pre></div>
 </div>
 <p>The rendered chart will then reflect these configurations:</p>
@@ -1766,7 +1766,7 @@ added to its specification:</p>
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Horsepower", "type": "quantitative"}, "y": {"field": "Miles_per_Gallon", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Horsepower", "type": "quantitative"}, "y": {"field": "Miles_per_Gallon", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -1785,7 +1785,7 @@ rather than transparent:</p>
 <span class="n">chart</span><span class="o">.</span><span class="n">to_dict</span><span class="p">()</span>
 </pre></div>
 </div>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>    {&#39;config&#39;: {&#39;background&#39;: &#39;white&#39;, &#39;view&#39;: {&#39;continuousWidth&#39;: 300, &#39;continuousHeight&#39;: 300}}, &#39;data&#39;: {&#39;url&#39;: &#39;https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json&#39;}, &#39;mark&#39;: {&#39;type&#39;: &#39;point&#39;}, &#39;encoding&#39;: {&#39;x&#39;: {&#39;field&#39;: &#39;Horsepower&#39;, &#39;type&#39;: &#39;quantitative&#39;}, &#39;y&#39;: {&#39;field&#39;: &#39;Miles_per_Gallon&#39;, &#39;type&#39;: &#39;quantitative&#39;}}, &#39;$schema&#39;: &#39;https://vega.github.io/schema/vega-lite/v6.4.1.json&#39;}
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>    {&#39;config&#39;: {&#39;background&#39;: &#39;white&#39;, &#39;view&#39;: {&#39;continuousWidth&#39;: 300, &#39;continuousHeight&#39;: 300}}, &#39;data&#39;: {&#39;url&#39;: &#39;https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json&#39;}, &#39;mark&#39;: {&#39;type&#39;: &#39;point&#39;}, &#39;encoding&#39;: {&#39;x&#39;: {&#39;field&#39;: &#39;Horsepower&#39;, &#39;type&#39;: &#39;quantitative&#39;}, &#39;y&#39;: {&#39;field&#39;: &#39;Miles_per_Gallon&#39;, &#39;type&#39;: &#39;quantitative&#39;}}, &#39;$schema&#39;: &#39;https://vega.github.io/schema/vega-lite/v6.4.1.json&#39;}
 </pre></div>
 </div>
 <div class="highlight-python notranslate" id="customization-rst-altair-source-41"><div class="highlight"><pre><span></span><span class="n">chart</span>
@@ -1797,7 +1797,7 @@ rather than transparent:</p>
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"background": "white", "view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Horsepower", "type": "quantitative"}, "y": {"field": "Miles_per_Gallon", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"background": "white", "view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Horsepower", "type": "quantitative"}, "y": {"field": "Miles_per_Gallon", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -1813,7 +1813,7 @@ theme named <code class="docutils literal notranslate"><span class="pre">'none'<
 <span class="n">chart</span><span class="o">.</span><span class="n">to_dict</span><span class="p">()</span>
 </pre></div>
 </div>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>    {&#39;data&#39;: {&#39;url&#39;: &#39;https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json&#39;}, &#39;mark&#39;: {&#39;type&#39;: &#39;point&#39;}, &#39;encoding&#39;: {&#39;x&#39;: {&#39;field&#39;: &#39;Horsepower&#39;, &#39;type&#39;: &#39;quantitative&#39;}, &#39;y&#39;: {&#39;field&#39;: &#39;Miles_per_Gallon&#39;, &#39;type&#39;: &#39;quantitative&#39;}}, &#39;$schema&#39;: &#39;https://vega.github.io/schema/vega-lite/v6.4.1.json&#39;}
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>    {&#39;data&#39;: {&#39;url&#39;: &#39;https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json&#39;}, &#39;mark&#39;: {&#39;type&#39;: &#39;point&#39;}, &#39;encoding&#39;: {&#39;x&#39;: {&#39;field&#39;: &#39;Horsepower&#39;, &#39;type&#39;: &#39;quantitative&#39;}, &#39;y&#39;: {&#39;field&#39;: &#39;Miles_per_Gallon&#39;, &#39;type&#39;: &#39;quantitative&#39;}}, &#39;$schema&#39;: &#39;https://vega.github.io/schema/vega-lite/v6.4.1.json&#39;}
 </pre></div>
 </div>
 <div class="highlight-python notranslate" id="customization-rst-altair-source-43"><div class="highlight"><pre><span></span><span class="n">chart</span>
@@ -1825,7 +1825,7 @@ theme named <code class="docutils literal notranslate"><span class="pre">'none'<
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Horsepower", "type": "quantitative"}, "y": {"field": "Miles_per_Gallon", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Horsepower", "type": "quantitative"}, "y": {"field": "Miles_per_Gallon", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -2052,7 +2052,7 @@ fill unless otherwise specified:</p>
   // embed when document is loaded, to ensure vega library is available
   // this works on all modern browsers, except IE8 and older
   document.addEventListener("DOMContentLoaded", function(event) {
-      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}, "mark": {"color": "black", "fill": "black"}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.2.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Horsepower", "type": "quantitative"}, "y": {"field": "Miles_per_Gallon", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}, "mark": {"color": "black", "fill": "black"}}, "data": {"url": "https://cdn.jsdelivr.net/npm/vega-datasets@v3.3.1/data/cars.json"}, "mark": {"type": "point"}, "encoding": {"x": {"field": "Horsepower", "type": "quantitative"}, "y": {"field": "Miles_per_Gallon", "type": "quantitative"}}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json"};
       var opt = {
         "mode": "vega-lite",
         "renderer": "canvas",
@@ -2323,8 +2323,8 @@ to the default U.S. English locale, use the following command:</p>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=cb8930eaaf36d9849b67"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=cb8930eaaf36d9849b67"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=64cc4de3f052d77215f0"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=64cc4de3f052d77215f0"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -2345,7 +2345,6 @@ to the default U.S. English locale, use the following command:</p>
 
   <p class="sphinx-version">
     Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
-    <br/>
   </p>
 </div>
       
@@ -2358,7 +2357,7 @@ to the default U.S. English locale, use the following command:</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.21.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.22.0.
 </p></div>
       
     </div>
